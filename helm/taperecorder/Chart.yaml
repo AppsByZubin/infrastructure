@@ -2,5 +2,5 @@ apiVersion: v2
 name: taperecorder
 description: Taperecorder market data recorder
 type: application
-version: 0.1.296
+version: 0.1.297
 appVersion: "1.0"
